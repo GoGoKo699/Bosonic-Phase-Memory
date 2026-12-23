@@ -17,6 +17,7 @@ The authoritative account is organized by scientific topic. Read the assumptions
 - [Constructive achievability](science/03-constructive-achievability.md): finite-support encoder, complete CPTP decoder, exact finite formulas, and convergence of the full logical channel.
 - [Finite resources](science/04-finite-resources.md): sharp mean-energy law, a worked qubit example, cyclic twirl, flat and sine envelopes, hard-cutoff loss distance, and code-specific joint-noise guarantees.
 - [Noise laws and architecture](science/05-noise-laws-and-architecture.md): exact wrapped Gaussian and Cauchy examples, equal-Ramsey comparison, dimension and storage-time laws, and model changes.
+- [Singular phases](science/07-singular-phases.md) gives the exact singular contribution at unlimited energy. For a regular measure of dimension alpha, the one-use dimension at fixed error scales as N^(1-alpha) on N levels.
 - [Prior work](science/06-prior-work.md): authoritative comparison with earlier coding, capacity, sensing, and loss-dephasing results.
 - [References](references/README.md): bibliography map and distinction between research sources and the educational anchor.
 - [Bibliography](references/references.bib): verified machine-readable source records.
@@ -32,7 +33,7 @@ The selected educational anchor is Steven M. Girvin, Introduction to Quantum Err
 
 ## Essential scientific distinctions
 
-- The exact optimum concerns one oscillator and one unobserved phase-noise interval, with a known integrable even unimodal density. A known symmetry center can be rotated to zero.
+- The central-cell formula concerns one oscillator and one unobserved phase-noise interval, with a known integrable even unimodal density. A known symmetry center can be rotated to zero.
 - The oscillator is the sole quantum memory through the interval. Retained classical encoding records and fresh recovery ancillas are allowed; coherent bypasses, preshared entanglement across the interval, external information about the realized phase, and intermediate correction change the task.
 - Entanglement fidelity uses the normalized maximally entangled input and a squared overlap. Worst-case reference-assisted fidelity and half-diamond error are separate operational quantities; unentangled pure-input fidelity is not substituted for them.
 - The central probability gives an unrestricted-energy supremum and infimum, approached by finite-support codes. For continuous strictly decreasing densities and d greater than one, no normal code attains the limit.
@@ -46,6 +47,6 @@ The selected educational anchor is Steven M. Girvin, Introduction to Quantum Err
 
 ## Reproduction route
 
-Run `python3 verification/check_finite_resources.py` with Python 3.10 or later. It requires the standard library and reproduces the committed expected output. Rebuild the figure with the pinned plotting dependency and command in verification/README.md. The figure and CSV are analytic predictions, not device data.
+Run `python3 verification/check_singular_phases.py` for the finite singular examples and `python3 verification/check_finite_resources.py` with Python 3.10 or later. It requires the standard library and reproduces the committed expected output. Rebuild the figure with the pinned plotting dependency and command in verification/README.md. The figure and CSV are analytic predictions, not device data.
 
 Numerical cases check finite formulas and indexing, including a qubit example of the mean-energy law. The general optimum, sharp scaling and loss bounds follow from the written proofs.

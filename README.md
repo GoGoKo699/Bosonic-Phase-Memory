@@ -21,6 +21,18 @@ The converse applies to every allowed code. A finite-support number-phase constr
 
 For fixed $`d\ge2`$ and a fixed continuously differentiable, symmetric unimodal density with $`p'(\pi/d)\lt0`$, the best fidelity deficit below $`w_d(p)`$ and the best excess half-diamond error above $`1-w_d(p)`$ both scale as $`\Theta(E^{-2})`$. The photon budget $`E`$ caps the encoded mean for every logical input, averaging over the retained classical record. The converse covers arbitrary deterministic codes, including those with arbitrarily high photon-number tails. The cyclically twirled sine code achieves the same order. [Sharp mean-energy law](science/04-finite-resources.md#sharp-mean-energy-law)
 
+## What if the phase has no density?
+
+Suppose the angle comes from infinitely many random ternary digits, each either 0 or 2. Every individual phase has probability zero, yet the possible angles occupy zero total length. With enough levels, **one oscillator can preserve any fixed register arbitrarily well** under this noise.
+
+More generally, let $`s`$ be the probability carried by the singular part of the law, and $`f`$ the normalized remaining density. The optimal entanglement fidelity is
+
+```math
+F_d(\mu)=s+(1-s)F_d(f).
+```
+
+The receiver gets no indication of which component occurred. Irregularly spaced copies of a reversible code let it identify and correct the singular component while keeping the original recovery for the density. With a hard cutoff of $`N`$ levels and an Ahlfors regular phase law of dimension $`\alpha`$, the largest register dimension at fixed error scales as $`\Theta(N^{1-\alpha})`$. [Theorem and proof](science/07-singular-phases.md)
+
 ## Main results
 
 | Result | Meaning | Authoritative account |
@@ -44,6 +56,7 @@ The central proof has two parts. Uniform phase averaging completely dephases the
 | What is the actual encoder, measurement, and recovery? | [Constructive achievability](science/03-constructive-achievability.md) |
 | How close can a mean-energy budget bring us to the phase-alias floor? | [Sharp mean-energy law](science/04-finite-resources.md#sharp-mean-energy-law) |
 | What changes when photons can also be lost? | [Finite-resource bounds](science/04-finite-resources.md) |
+| Which errors can be corrected on sets of zero angular length? | [Singular phases and the cutoff law](science/07-singular-phases.md) |
 | What does this imply for register size and storage time? | [Noise laws and architecture](science/05-noise-laws-and-architecture.md) |
 | Which ingredients are established, and which comparison is new? | [Prior work](science/06-prior-work.md) and [bibliography](references/references.bib) |
 | Which calculations can be reproduced? | [Verification](verification/README.md) |
@@ -68,15 +81,16 @@ From the repository root, with Python 3.10 or later:
 
 ```sh
 python3 verification/check_finite_resources.py
+python3 verification/check_singular_phases.py
 ```
 
 The calculation checks use the standard library. The [verification guide](verification/README.md) explains the independent formulas compared, records the expected output, and gives the plotting command and pinned dependency. Finite numerical checks complement the written proofs.
 
 ## Scope
 
-The exact theorem concerns one oscillator, one unobserved random phase interval, a known symmetric unimodal density, and preservation of the entire logical register, including entanglement with an inaccessible reference. The mean-energy law gives the order of approach at fixed dimension and fixed density with nonzero boundary slope. The joint loss bounds apply to the specified finite codes and to the stated hard-cutoff and phase-only comparisons.
+The central-cell theorem concerns one oscillator, one unobserved random phase interval, a known symmetric unimodal density, and preservation of the entire logical register, including entanglement with an inaccessible reference. The mean-energy law gives the order of approach at fixed dimension and fixed density with nonzero boundary slope. The joint loss bounds apply to the specified finite codes and to the stated hard-cutoff and phase-only comparisons.
 
-Two modes under the same collective phase have degenerate fixed-total-number subspaces and can evade the single-mode bound. External phase information, continuous correction, and arbitrary multimodal phase densities change the problem. The [model](science/01-model-and-question.md) and [physical interpretation](science/05-noise-laws-and-architecture.md) explain these boundaries.
+Two modes under the same collective phase have degenerate fixed-total-number subspaces and can evade the single-mode bound. External phase information and continuous correction change the problem. The separation theorem leaves the optimum for an arbitrary multimodal density open. The [model](science/01-model-and-question.md) and [physical interpretation](science/05-noise-laws-and-architecture.md) explain these boundaries.
 
 ## Purpose and contact
 

@@ -165,3 +165,15 @@ At the uniform-noise boundary, $`r=0`$ and the same simple code attains $`F_e=1/
 The final applications use the locally derived theorem: [M27](milestones.md#m27) compares noise laws at equal Ramsey coherence, [M28](milestones.md#m28) translates phase uncertainty into register size and time, and [M29](milestones.md#m29) identifies architectural changes that alter the assumptions. The [noise-law chapter](../science/05-noise-laws-and-architecture.md) gives their exact formulas and controlled approximations.
 
 [M30](milestones.md#m30) returns to the full contribution. Girvin is the single educational anchor. The primary research papers in [prior work](../science/06-prior-work.md) establish the inherited constructions and closest results; they remain research references, rather than additional prerequisite textbooks.
+
+## A probe that distinguishes a half-turn
+
+After Girvin §§4 and 6.1, take two equally likely errors, zero and a half-turn. Encode logical basis state $`|j\rangle`$, for $`j=0,1`$, as
+
+```math
+(|j\rangle+|j+3\rangle)/\sqrt{2}.
+```
+
+Splitting off the block index gives a plus or minus state. Its sign identifies the rotation without revealing $`j`$. In the minus case, undo the remaining logical phase flip. If the two starts were 0 and 2, the block sign would always be plus and the logical state would dephase completely. This is why the positions of copies matter.
+
+At [M29](milestones.md#m29), use this example to ask how a syndrome can be useful for *one component* of a phase distribution. The [general construction](../science/07-singular-phases.md) answers by using a low-rank probe test with small false-alarm probability on the density component.

@@ -6,6 +6,8 @@ One oscillator has infinitely many energy levels. The question here is how well 
 
 The single educational anchor is **Steven M. Girvin, [Introduction to Quantum Error Correction and Fault Tolerance](https://arxiv.org/html/2111.08894v4)**, *SciPost Physics Lecture Notes* 70 (2023), DOI [10.21468/SciPostPhysLectNotes.70](https://doi.org/10.21468/SciPostPhysLectNotes.70). The reading route uses arXiv version 4, dated 6 January 2023.
 
+For singular noise, start with the [half-turn example](girvin-bridge.md#a-probe-that-distinguishes-a-half-turn), then read [the separation theorem](../science/07-singular-phases.md) with M29 and M30.
+
 The [Girvin-to-project bridge](girvin-bridge.md) identifies the useful sections on quantum operations, recovery, oscillator states, photon loss, and bosonic error correction. It translates their notation and explains the additional ingredients supplied by this project. The primary research papers in the [bibliography](../references/README.md) support attribution and specialist proofs; Girvin remains the educational anchor.
 
 The [milestone map](milestones.md) contains exactly **30 understanding targets**. Its allocation follows the scientific story:

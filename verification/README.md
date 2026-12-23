@@ -41,3 +41,7 @@ The plotting environment uses Matplotlib 3.10.8. The generator writes [equal_ram
 The figure compares the exact wrapped-Gaussian and wrapped-Cauchy benchmarks at the same adjacent-level Ramsey coherence, $`e^{-\chi}`$ with $`\chi=0.01`$, for logical dimensions $`2`$ through $`256`$. The values come from the formulas in [noise laws and architecture](../science/05-noise-laws-and-architecture.md); they are not measured data. The Gaussian calculation uses a convergent image sum, which avoids cancellation in very small tail probabilities.
 
 The generated figure was visually inspected for legibility and clipping. The CSV records the full numerical values used in the plot.
+
+## Singular phase checks
+
+Run `python3 verification/check_singular_phases.py` from the repository root with the standard library. It compares physical rotations and the probe decision on two atoms, integrates the uniform component by exact Fourier quadrature, enumerates 512 input masks including the predecessor bit, and checks the bin decoder on four discrete phase laws. Finite complex sums use absolute tolerance $`2\times10^{-12}`$. The two-atom and uniform mixture has fidelity $`3/4`$. The tests exercise small finite instances of the [proof](../science/07-singular-phases.md). The limiting result uses compact approximation and covariance estimates.

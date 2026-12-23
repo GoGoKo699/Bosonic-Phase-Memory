@@ -410,7 +410,7 @@ Dependencies refer to earlier milestone IDs. They describe the structure of the 
 
 **Central question.** Which changes alter the problem so that the single-mode optimum no longer applies?
 
-**Understanding target.** Identify how additional coherent modes, phase side information, or correction during the interval change the assumptions. Two modes under a common total-number phase have degenerate fixed-number subspaces and can store information perfectly against that collective noise. For a joint $`L^1`$ phase density, independent uniform averaging over all phase components instead yields a related probability-volume converse, with no matching general code established here. Conditional phase observations have their own density-dependent upper bound.
+**Understanding target.** Use the [two-start example](girvin-bridge.md#a-probe-that-distinguishes-a-half-turn) to distinguish a syndrome encoded within one oscillator from an extra mode. Explain why the [singular-phase decoder](../science/07-singular-phases.md) can switch between two recoveries without a supplied flag. Identify how additional coherent modes, phase side information, or correction during the interval change the assumptions. Two modes under a common total-number phase have degenerate fixed-number subspaces and can store information perfectly against that collective noise. For a joint $`L^1`$ phase density, independent uniform averaging over all phase components instead yields a related probability-volume converse, with no matching general code established here. Conditional phase observations have their own density-dependent upper bound.
 
 **Dependencies and story role.** Depends on [M11](#m11), [M12](#m12), [M14](#m14), [M21](#m21), and [M28](#m28). It locates the architectural conclusions within the exact physical resources that make them valid.
 
@@ -424,7 +424,7 @@ Dependencies refer to earlier milestone IDs. They describe the structure of the 
 
 **Central question.** What does the project establish when its theorem, construction, resources, and physical interpretation are considered together?
 
-**Understanding target.** Explain how uniform phase averaging bounds every code’s response, unimodality selects the central probability mass, and an inherited number-phase construction matches the unlimited-energy benchmark. A mean-energy constraint then sharpens the benchmark to an inverse-square approach law in each reference-assisted metric for smooth densities with nonzero boundary slope at fixed dimension. Describe which additional loss guarantees apply to the explicit finite implementations.
+**Understanding target.** Explain how uniform phase averaging bounds every code’s response, unimodality selects the central probability mass, and an inherited number-phase construction matches the unlimited-energy benchmark. A mean-energy constraint then sharpens the benchmark to an inverse-square approach law in each reference-assisted metric for smooth densities with nonzero boundary slope at fixed dimension. For a general phase law, separate the singular mass from the density optimum. Derive the cutoff exponent from angular packing and smoothing and distinguish a fixed register from one that grows. Describe which additional loss guarantees apply to the explicit finite implementations.
 
 **Dependencies and story role.** Integrates the narrative, particularly [M21](#m21), [M24](#m24), [M26](#m26), [M27](#m27), [M28](#m28), and [M29](#m29). It closes the map by connecting the proof to the physical claim and to the precise contribution relative to prior work.
 
