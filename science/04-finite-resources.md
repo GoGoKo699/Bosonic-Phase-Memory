@@ -130,7 +130,7 @@ This is finite. Indeed, integration by parts, Parseval, and Cauchy–Schwarz giv
 \sum_{r=1}^{\infty}r^2|\widehat p(r)|^2
 =\pi\lVert p'\rVert_2^2,
 \qquad
-B_{\rm F}\le\sqrt{\frac{2\pi}{3}}\,\lVert p'\rVert_2.
+B_{\rm F}\le\sqrt{2\pi/3}\,\lVert p'\rVert_2.
 ```
 
 Subtracting the finite Fourier sum from the interval mass gives
@@ -253,7 +253,7 @@ c_r\mathrm{Re}\,\widehat p(r)\frac{\sin(ra)}r.
 Choose the standard sine envelope [3],
 
 ```math
-g_k=\sqrt{\frac2{M+1}}\sin\left[\frac{\pi(k+1)}{M+1}\right].
+g_k=\sqrt{2/(M+1)}\sin\left[\frac{\pi(k+1)}{M+1}\right].
 ```
 
 It is symmetric about $`(M-1)/2`$, so every photon-number entry in the resource ledger remains unchanged. Its adjacent gauge overlap is
@@ -419,7 +419,7 @@ Write $`\mathcal A_\eta`$ for the quantum-limited pure-loss channel with $`0\le\
 ```math
 A_\ell|n\rangle=
 \begin{cases}
-\sqrt{\binom n\ell}(1-\eta)^{\ell/2}\eta^{(n-\ell)/2}|n-\ell\rangle,&n\ge\ell,\\
+\left[\binom n\ell\right]^{1/2}(1-\eta)^{\ell/2}\eta^{(n-\ell)/2}|n-\ell\rangle,&n\ge\ell,\\
 0,&n\lt \ell.
 \end{cases}
 ```
@@ -539,7 +539,7 @@ The full fidelity can be evaluated without phase quadrature. For $`\ell=0,d,2d,\
 
 ```math
 b_{\ell,m}=\frac{g_{\lfloor(m+\ell)/d\rfloor}}{\sqrt d}
-\sqrt{\binom{m+\ell}{\ell}}
+\left[\binom{m+\ell}{\ell}\right]^{1/2}
 (1-\eta)^{\ell/2}\eta^{m/2},
 \qquad
 c_{\ell,r}=\sum_{m=0}^{N-\ell-1-r}b_{\ell,m}b_{\ell,m+r}.
@@ -589,7 +589,7 @@ The exponential form is tighter; the last expression makes resource choices tran
 For the flat envelope, use $`\delta_N=B_1/N`$. Ignoring the integer constraint, the displayed upper bound is minimized at
 
 ```math
-N_0=\sqrt{\frac{2B_1}{ws}},
+N_0=\sqrt{2B_1/(ws)},
 ```
 
 and its excess above $`1-w`$ is at most $`\sqrt{2B_1ws}`$, apart from the favorable $`-ws/2`$ term. When $`N_0\ge d`$, choosing $`N=d\lceil N_0/d\rceil`$ adds at most $`wsd/2`$. This is a constructive $`O(s^{1/2})`$ approach to the phase benchmark as loss tends to zero.
@@ -622,7 +622,7 @@ Thus a fully specified finite-energy protocol approaches the pure-phase optimum 
 At zero loss, a target excess phase error $`\delta\gt 0`$ is guaranteed by $`N\ge B_1/\delta`$ for the flat code. For the sine code it is enough that
 
 ```math
-M+1\ge\frac{\pi^2}{2}\sqrt{\frac{L}{d\delta}}.
+M+1\ge\frac{\pi^2}{2}\sqrt{L/(d\delta)}.
 ```
 
 These are explicit sufficient resource budgets. They do not give necessary energy requirements.
