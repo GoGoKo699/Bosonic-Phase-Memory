@@ -11,12 +11,11 @@ The authoritative explanation of what each work establishes, what this project i
 | Finite photon support, sine envelope, and loss | [Finite resources](../science/04-finite-resources.md) | `BerryWiseman2000`, `IvanSabapathySimon2011`, `LeviantXuJiangRosenblum2022` |
 | Singular laws and finite code dimension | [Separation and cutoff proof](../science/07-singular-phases.md) | `Klesse2007`, `HuangLamiWilde2024` |
 | Wrapped noise laws and storage-time consequences | [Noise laws and architecture](../science/05-noise-laws-and-architecture.md) | `NISTDLMFThetaProduct`, `LamiWilde2023` |
+| Two uses and phase coding | [Two oscillators](../science/08-two-oscillators.md) | `Zheng2024`, `Tomamichel2016` |
 | Earlier converses, capacity results, sensing, and code optimization | [Prior work](../science/06-prior-work.md) | The full bibliography, with the scope of each comparison stated in that chapter |
 
-Bibliographic metadata were checked against primary publisher, author, or arXiv records on 23 October 2026. The bibliography records sources used by the project; it is not an exhaustive survey of bosonic quantum error correction.
+The original bibliographic metadata were checked against primary publisher, author, or arXiv records on 23 October 2026. The bibliography records sources used by the project; it is not an exhaustive survey of bosonic quantum error correction.
 
 ## Selected educational anchor
 
-`Girvin2023` identifies Steven M. Girvin, _Introduction to Quantum Error Correction and Fault Tolerance_, SciPost Physics Lecture Notes 70 (2023), [DOI:10.21468/SciPostPhysLectNotes.70](https://doi.org/10.21468/SciPostPhysLectNotes.70). The reading route uses [arXiv:2111.08894v4](https://arxiv.org/html/2111.08894v4), revised 6 January 2023.
-
-Girvin is the sole educational anchor for [the bridge](../learning/girvin-bridge.md) and [the milestone map](../learning/milestones.md). Its role is to supply background and notation. The primary research bibliography above serves attribution and comparison; it is not an additional prerequisite reading list. The local science chapters supply the exact theorem, finite-code calculations, and resource qualifications that the learning route develops.
+`Wilde2017` identifies Mark M. Wilde, [*Quantum Information Theory*, second edition](https://doi.org/10.1017/9781316809976). The [bridge](../learning/anchor.md) and [milestone map](../learning/milestones.md) connect fidelity, isometric recovery and channel capacity to the memory problem. `Girvin2023` provides optional specialist background on oscillator codes.

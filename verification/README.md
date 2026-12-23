@@ -45,3 +45,20 @@ The generated figure was visually inspected for legibility and clipping. The CSV
 ## Singular phase checks
 
 Run `python3 verification/check_singular_phases.py` from the repository root with the standard library. It compares physical rotations and the probe decision on two atoms, integrates the uniform component by exact Fourier quadrature, enumerates 512 input masks including the predecessor bit, and checks the bin decoder on four discrete phase laws. Finite complex sums use absolute tolerance $`2\times10^{-12}`$. The two-atom and uniform mixture has fidelity $`3/4`$. The tests exercise small finite instances of the [proof](../science/07-singular-phases.md). The limiting result uses compact approximation and covariance estimates.
+
+
+## Two independent oscillators
+
+The [two-use proof](../science/08-two-oscillators.md) treats independent, equally likely identity and complete number dephasing. From the repository root, with Python 3.10 or later and NumPy (tested with 2.3.5), run
+
+```sh
+cd verification/two_uses
+OPENBLAS_NUM_THREADS=1 python3 verify.py
+OPENBLAS_NUM_THREADS=1 python3 check_table.py
+```
+
+[The main check](two_uses/verify.py) uses [direct channel operations](two_uses/direct.py) and a separate [character calculation](two_uses/shifts.py). At 8, 18 and 32 levels it checks the encoder and the full recovery isometries, trace preservation and each branch score. For the eight-level example the balanced score is 0.750854359129. Prioritizing the rows gives 0.71875.
+
+It also checks the inequalities for 120 normalized Kraus operators from 40 complex encoders, detects the failure of the unfiltered estimate and averages moments over small shift tables. The absolute tolerance is 1e-9. Run with Python assertions enabled.
+
+[The second check](two_uses/check_table.py) compares 24 real Gram square roots of order 576 with the character calculation for the [stored shift table](two_uses/shifts-288.txt). At 288 levels and logical dimension 24, both give 0.750010373955 within 1e-10. The [recorded results](two_uses/verification.txt) cover the first command. The asymptotic claims rely on the proofs.

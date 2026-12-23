@@ -21,6 +21,18 @@ The converse applies to every allowed code. A finite-support number-phase constr
 
 For fixed $`d\ge2`$ and a fixed continuously differentiable, symmetric unimodal density with $`p'(\pi/d)\lt0`$, the best fidelity deficit below $`w_d(p)`$ and the best excess half-diamond error above $`1-w_d(p)`$ both scale as $`\Theta(E^{-2})`$. The photon budget $`E`$ caps the encoded mean for every logical input, averaging over the retained classical record. The converse covers arbitrary deterministic codes, including those with arbitrarily high photon-number tails. The cyclically twirled sine code achieves the same order. [Sharp mean-energy law](science/04-finite-resources.md#sharp-mean-energy-law)
 
+## What can a second oscillator store?
+
+Each oscillator has $`N`$ levels. Independently, a fair coin leaves it alone or completely dephases its number basis. Nobody sees the coins. At entanglement fidelity $`3/4`$, one oscillator can hold a qubit for $`N\ge2`$. With two oscillators, the largest joint logical dimension satisfies
+
+```math
+d_N=\sqrt{2N}+O(1).
+```
+
+The [two-oscillator proof](science/08-two-oscillators.md) gives a balanced encoding and one recovery that works without knowing which oscillator dephased. It also bounds every deterministic joint code. For eight levels per oscillator, the four-label example reaches $`0.7508543591`$.
+
+The sister project [Bosonic Phase-Noise Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity) evaluates the same channel over many independent uses. Its exact cyclic capacity formula lets us compare the total information stored in two uses at fixed fidelity with the rate per use at vanishing error.
+
 ## What if the phase has no density?
 
 Suppose the angle comes from infinitely many random ternary digits, each either 0 or 2. Every individual phase has probability zero, yet the possible angles occupy zero total length. With enough levels, **one oscillator can preserve any fixed register arbitrarily well** under this noise.
@@ -63,9 +75,9 @@ The central proof has two parts. Uniform phase averaging completely dephases the
 
 ## Learn the project
 
-The educational anchor is **Steven M. Girvin, [Introduction to Quantum Error Correction and Fault Tolerance](https://arxiv.org/html/2111.08894v4)**, *SciPost Physics Lecture Notes* 70 (2023). The [Girvin-to-project bridge](learning/girvin-bridge.md) selects the relevant sections, translates notation and assumptions, and supplies the steps needed to reach the phase-memory theorem.
+The educational anchor is Mark M. Wilde, [*Quantum Information Theory*, second edition (2017)](https://doi.org/10.1017/9781316809976). The [source bridge](learning/anchor.md) connects channel dilations, fidelity and quantum coding to the oscillator models.
 
-The [30-milestone map](learning/milestones.md) has two connected phases: **12 background milestones** build the physical and operational model; **18 narrative milestones** develop the converse, matching construction, resource bounds, and architectural meaning. The targets belong to the project and apply to any reader.
+The [30-milestone map](learning/milestones.md) has two connected phases: **12 background milestones** build the physical and operational model; **18 narrative milestones** develop the converse, matching construction, resource bounds, and the transition from one oscillator to two. The targets belong to the project and apply to any reader.
 
 Start at the [learning entrypoint](learning/README.md) for the guided route, or use the [scientific reading guide for LLMs](llms.txt) to locate authoritative statements and preserve the distinctions between the exact optimum, finite constructions, and physical implementation.
 
@@ -84,7 +96,7 @@ python3 verification/check_finite_resources.py
 python3 verification/check_singular_phases.py
 ```
 
-The calculation checks use the standard library. The [verification guide](verification/README.md) explains the independent formulas compared, records the expected output, and gives the plotting command and pinned dependency. Finite numerical checks complement the written proofs.
+These two programs use the standard library. The [two-oscillator checks](verification/README.md#two-independent-oscillators) also use NumPy. The [verification guide](verification/README.md) explains the independent formulas compared, records the expected output, and gives the plotting command and pinned dependency. Finite numerical checks complement the written proofs.
 
 ## Scope
 
