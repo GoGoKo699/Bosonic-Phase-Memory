@@ -11,6 +11,7 @@ The story begins with a resource question: whether the infinite number of levels
 | [5. Noise laws and architecture](05-noise-laws-and-architecture.md) | Evaluates Gaussian and Cauchy laws, explains register-size and time consequences, and compares equal Ramsey coherence. |
 | [6. Prior work](06-prior-work.md) | Attributes the code, statistical framework, and existing phase-tail formulas; compares the operational statement with nearby results. |
 | [7. Singular phases](07-singular-phases.md) | Separates arbitrary phase laws into two components and gives the dimension law under a hard cutoff. |
+| [8. Two independent oscillators](08-two-oscillators.md) | Gives the sharp dimension law, its arbitrary-code converse and balanced partitions for two unflagged uses. |
 
 ## Proof dependencies
 
@@ -19,6 +20,8 @@ The exact optimum uses the upper bound in page 2 and the matching sequence in pa
 Page 4 adds a mean-energy continuity bound to the page 2 response budget. With fixed register dimension and nonzero density slope at the phase-cell boundary, the transition region forces an inverse-square gap for every code. The cyclically twirled sine construction matches it while meeting the mean budget on every logical input. The chapter separately gives achievable joint-noise guarantees and a universal phase-only ceiling that also holds under loss.
 
 Page 5 substitutes verified phase densities into the proved benchmark. The Gaussian weak-wrapping formula and limiting scalings are distinguished from exact wrapped probabilities. The comparison at equal Ramsey coherence keeps fixed dimension and fixed target error separate.
+
+Page 8 uses the separable overlap bound from page 2 on the doubly dephased branch. A common recovery couples the two single-error branches through rank-one intersections. The exact cyclic formula in [Bosonic Phase-Noise Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/70793515f76fb7083f12ca0579505409fa6d8415/science/02-phase-quantization.md) supplies the long-block comparison.
 
 The [reproduction guide](../verification/README.md) identifies the finite identities and numerical comparisons that are checked computationally. Those checks support the derivations at their tested parameters; the written arguments establish the general claims.
 

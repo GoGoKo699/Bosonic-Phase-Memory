@@ -1,34 +1,25 @@
 # Learning Bosonic Phase Memory
 
-One oscillator has infinitely many energy levels. The question here is how well those levels can preserve an arbitrary quantum register through an unknown phase rotation. Understanding the answer requires connecting three ideas: the coherence that a phase shift changes, the information that recovery can extract without measuring the register, and a bound that applies to every possible encoding.
+A memory can return every photon number correctly and still lose the quantum state. Start with [a qubit that passes every number test](anchor.md#a-qubit-that-passes-every-number-test). Then ask how much a better encoding can save, first in one oscillator and then in two oscillators with independent noise.
 
-## One anchor and a project-defined map
-
-The single educational anchor is **Steven M. Girvin, [Introduction to Quantum Error Correction and Fault Tolerance](https://arxiv.org/html/2111.08894v4)**, *SciPost Physics Lecture Notes* 70 (2023), DOI [10.21468/SciPostPhysLectNotes.70](https://doi.org/10.21468/SciPostPhysLectNotes.70). The reading route uses arXiv version 4, dated 6 January 2023.
-
-For singular noise, start with the [half-turn example](girvin-bridge.md#a-probe-that-distinguishes-a-half-turn), then read [the separation theorem](../science/07-singular-phases.md) with M29 and M30.
-
-The [Girvin-to-project bridge](girvin-bridge.md) identifies the useful sections on quantum operations, recovery, oscillator states, photon loss, and bosonic error correction. It translates their notation and explains the additional ingredients supplied by this project. The primary research papers in the [bibliography](../references/README.md) support attribution and specialist proofs; Girvin remains the educational anchor.
-
-The [milestone map](milestones.md) contains exactly **30 understanding targets**. Its allocation follows the scientific story:
-
-| Phase | Milestones | What the phase connects |
-|---|---|---|
-| Background and preliminaries | M01–M12 | Number states, phase coherence, channels, recovery, reference-assisted errors, and resources become one precise memory problem. |
-| Narrative and innovation | M13–M30 | The fidelity-response bound and modular-phase code give the exact optimum, the sharp mean-energy law, and architectural consequences. |
-
-Each phase moves from individual objects and mechanisms to a synthesis. Each milestone states its central question, understanding target, dependencies, conceptual connection, and source pointers. The map is shared scientific material; its targets do not depend on a reader's prior knowledge.
+The educational anchor is **Mark M. Wilde, [_Quantum Information Theory_](https://www.cambridge.org/core/books/quantum-information-theory/247A740E156416531AA8CB97DFDAE438), second edition, Cambridge University Press (2017)**. The [source bridge](anchor.md) selects the relevant sections, explains the notation and connects §9.5, _Fidelity of a Quantum Channel_, to the proofs. The same book provides the background for [Bosonic Phase-Noise Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity), where the question is how many qubits per use can be sent reliably over long blocks.
 
 ## Reading routes
 
-| Starting point | Route |
-|---|---|
-| Build the physical picture | Read the [bridge](girvin-bridge.md), then follow [M01–M12](milestones.md#m01) alongside the [model](../science/01-model-and-question.md). |
-| Understand why the bound is universal | Follow [M13 onward](milestones.md#m13) with the [exact benchmark](../science/02-exact-benchmark.md) and [matching construction](../science/03-constructive-achievability.md). |
-| Connect the ideal limit to resources | Follow [M22–M26](milestones.md#m22) and the [mean-energy theorem](../science/04-finite-resources.md#sharp-mean-energy-law). Compare the mean budget used for phase memory with the hard cutoff used in the loss bound. |
-| Interpret the architectural consequences | Read [noise laws and architecture](../science/05-noise-laws-and-architecture.md), then the [prior-work comparison](../science/06-prior-work.md) and the map's final synthesis. |
-| Check the numerical examples | Use the [verification guide](../verification/README.md); the general claims remain grounded in their written proofs. |
+| Question | Example or explanation | Authoritative account |
+|---|---|---|
+| How do we test a memory with an entangled input? | [The reference test](anchor.md#what-the-fidelity-test-measures) | [Model and error measures](../science/01-model-and-question.md) |
+| Why does one angular cell determine the optimum for symmetric unimodal noise? | [The fidelity budget](anchor.md#one-oscillator-and-a-density) | [Universal bound](../science/02-exact-benchmark.md) and [matching decoder](../science/03-constructive-achievability.md) |
+| How do photon resources and loss affect a real code? | [What the photons cost](anchor.md#what-the-photons-cost) | [Finite resources](../science/04-finite-resources.md) and [noise laws](../science/05-noise-laws-and-architecture.md) |
+| What if the phase distribution has no density? | [A half-turn probe](anchor.md#a-probe-that-distinguishes-a-half-turn) | [Singular phases and the cutoff law](../science/07-singular-phases.md) |
+| How does a decoder handle either of two dephasings if neither is announced? | [Eight levels per oscillator](anchor.md#eight-levels-per-oscillator) | [Two-use theorem and proof](../science/08-two-oscillators.md) |
+| How does fixed-error storage compare with quantum capacity? | [A dimension and a rate](anchor.md#a-dimension-and-a-rate) | [Operational comparison](../science/08-two-oscillators.md#one-use-two-uses-and-capacity) and [prior work](../science/06-prior-work.md) |
 
-The route connects the exact phase-alias floor to the photon cost of approaching it. The mean-energy theorem applies to one phase-only interval at fixed register dimension and noise law with nonzero slope at the phase-cell boundary. The loss chapter gives guarantees for explicit finite codes under the additional noise mechanism.
+## Thirty milestones
 
-[Scientific account](../science/README.md) · [Repository overview](../README.md) · [LLM reading guide](../llms.txt)
+The [milestone map](milestones.md) gives each question an understanding target, dependencies, a conceptual connection and source pointers. Its two phases follow the structure of the science.
+
+- **Background and preliminaries, [M01–M12](milestones.md#m01).** Number states, relative phase, quantum channels, recovery, reference tests and resource constraints together define the two memory tasks.
+- **Narrative and innovation, [M13–M30](milestones.md#m13).** The argument goes from a code’s response to the exact one-mode optimum, the photon cost and the limits of the physical interpretation. [M28–M30](milestones.md#m28) connect singular phases, the joint decoder and the comparison with long-block coding.
+
+[Science map](../science/README.md) · [Bibliography](../references/references.bib) · [Verification guide](../verification/README.md) · [Repository overview](../README.md) · [LLM reading guide](../llms.txt)
