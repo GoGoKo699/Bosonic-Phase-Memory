@@ -9,6 +9,7 @@ The authoritative explanation of what each work establishes, what this project i
 | Universal single-use benchmark and its operational scope | [Exact benchmark](../science/02-exact-benchmark.md) | `GottesmanKitaevPreskill2001`, `GrimsmoCombesBaragiola2020`, `LamiWilde2023` |
 | Number-phase encoder, phase measurement, and limiting decoder | [Constructive achievability](../science/03-constructive-achievability.md) | `GottesmanKitaevPreskill2001`, `GrimsmoCombesBaragiola2020`, `HuangLamiWilde2024` |
 | Finite photon support, sine envelope, and loss | [Finite resources](../science/04-finite-resources.md) | `BerryWiseman2000`, `IvanSabapathySimon2011`, `LeviantXuJiangRosenblum2022` |
+| Singular laws and finite code dimension | [Separation and cutoff proof](../science/07-singular-phases.md) | `Klesse2007`, `HuangLamiWilde2024` |
 | Wrapped noise laws and storage-time consequences | [Noise laws and architecture](../science/05-noise-laws-and-architecture.md) | `NISTDLMFThetaProduct`, `LamiWilde2023` |
 | Earlier converses, capacity results, sensing, and code optimization | [Prior work](../science/06-prior-work.md) | The full bibliography, with the scope of each comparison stated in that chapter |
 

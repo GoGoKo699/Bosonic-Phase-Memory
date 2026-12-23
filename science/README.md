@@ -1,6 +1,6 @@
 # Scientific account
 
-The story begins with a resource question: whether the infinite number of levels in one oscillator can make an arbitrary logical register arbitrarily resistant to an unobserved phase rotation. The answer is an exact phase-cell probability. Its derivation connects a universal entanglement constraint to the modular phase measured by an established number-phase code. A finite mean photon budget limits how quickly any code’s fidelity response can change at the edge of the phase cell. This gives a sharp resource law for approaching the unlimited-energy benchmark.
+The story begins with a resource question: whether the infinite number of levels in one oscillator can make an arbitrary logical register arbitrarily resistant to an unobserved phase rotation. For an even unimodal density the answer is an exact phase-cell probability. A singular law admits arbitrarily accurate storage at every fixed register dimension. Its derivation connects a universal entanglement constraint to the modular phase measured by an established number-phase code. A finite mean photon budget limits how quickly any code’s fidelity response can change at the edge of the phase cell. This gives a sharp resource law for approaching the unlimited-energy benchmark.
 
 | Page | Scientific role |
 |---|---|
@@ -10,6 +10,7 @@ The story begins with a resource question: whether the infinite number of levels
 | [4. Finite resources](04-finite-resources.md) | Proves the sharp mean-energy law, gives a worked qubit example, and derives photon-loss robustness bounds. |
 | [5. Noise laws and architecture](05-noise-laws-and-architecture.md) | Evaluates Gaussian and Cauchy laws, explains register-size and time consequences, and compares equal Ramsey coherence. |
 | [6. Prior work](06-prior-work.md) | Attributes the code, statistical framework, and existing phase-tail formulas; compares the operational statement with nearby results. |
+| [7. Singular phases](07-singular-phases.md) | Separates arbitrary phase laws into two components and gives the dimension law under a hard cutoff. |
 
 ## Proof dependencies
 

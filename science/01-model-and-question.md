@@ -41,7 +41,7 @@ In particular, the uniform density is $`u(\theta)=1/(2\pi)`$. Define Fourier coe
 
 Then $`\mathcal D_p(|n\rangle\langle m|)=\widehat p(n-m)|n\rangle\langle m|`$. For even $`p`$, these coefficients are real and equal to the corresponding cosine averages. No Gaussian approximation is part of the channel definition.
 
-The exact result assumes that $`p(\theta)=p(-\theta)`$ and that $`p`$ is nonincreasing on $`[0,\pi]`$, up to changes on a measure-zero set. A known shift of the symmetry center is removed by a known rotation. Wrapped Gaussian and wrapped Cauchy densities meet these assumptions; [noise laws and architecture](05-noise-laws-and-architecture.md) gives their explicit forms and consequences. The completely noiseless phase point mass is a useful limit, but is not itself an integrable density.
+The [singular-phase extension](07-singular-phases.md) replaces the density times angle measure with a general Borel probability measure in the same random-unitary integral. Its cutoff theorem restricts occupied levels to zero through $`N-1`$. The central-cell result assumes that $`p(\theta)=p(-\theta)`$ and that $`p`$ is nonincreasing on $`[0,\pi]`$, up to changes on a measure-zero set. A known shift of the symmetry center is removed by a known rotation. Wrapped Gaussian and wrapped Cauchy densities meet these assumptions; [noise laws and architecture](05-noise-laws-and-architecture.md) gives their explicit forms and consequences. The completely noiseless phase point mass is a useful limit, but is not itself an integrable density.
 
 ## Allowed operations and information
 

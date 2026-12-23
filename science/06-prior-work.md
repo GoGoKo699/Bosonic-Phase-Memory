@@ -128,10 +128,16 @@ These sources also explain why taking photon number to infinity in a loss-free c
 
 ## Scientific significance and its limits
 
-The strongest scientific conclusion is that an oscillator's unlimited number of levels does not allow unlimited quantum memory quality at fixed phase uncertainty. There is an exact register-size/error tradeoff, and a known code family exhausts what every allowed code can do in the stated model. This changes a code-specific phase window into a physical optimum.
+For a unimodal density with positive mass outside the central cell, a fidelity ceiling persists even with unlimited photon number. There is an exact register-size/error tradeoff, and a known code family exhausts what every allowed code can do in the stated model. This changes a code-specific phase window into a physical optimum.
 
 Three aspects make that result more informative than a scaling estimate. It gives the full fixed-dimension error curve, rather than only a rate or exponent. It identifies an optimal worst-case operational error, not just an average selected observable. It also exposes the failure of a single Ramsey contrast to certify a large register's fidelity, including the reversal between the Gaussian and Cauchy examples as the dimension changes. The proof remains short because uniform phase averaging destroys all entanglement and the optimal remaining statistical test has a simple geometry.
 
 The unrestricted proof and its explicit code give a global single-use benchmark. The finite-energy converse identifies the best order of approach to that benchmark under a mean-photon cap. It covers every encoder and recovery in the model, including photon-number distributions with infinite variance. Its scope is the asymptotic order at fixed dimension and phase density. The exact finite-energy value, experimental control costs, and fault-tolerance thresholds remain open.
 
 The mathematical limits are also clear. Arbitrary multimodal phase densities retain the same probability-mass converse, but the present construction is not proved to attain it. Several independently noisy modes, correlated phase sensors, and intermediate correction define further optimizations. These are scope boundaries of the established result, not assumptions that can be silently removed.
+
+## Singular phase laws
+
+[The one-use separation](07-singular-phases.md) requires the same encoding to preserve the optimum on a density while correcting rotations on a null set. The number-phase measurement and the uniform phase converse enter again. The additional steps are the irregular placement of copies and a partial isometry on a shrinking Fourier neighborhood. A periodic probe can identify different singular angles with each other.
+
+[Klesse](https://arxiv.org/abs/quant-ph/0701102) develops average entanglement-fidelity bounds for random subspace codes. In the cutoff result, number bins make the environment states close, and a controlled purification alignment gives an error bound uniform over entangled inputs. The converse uses angular smoothing. The related [bosonic phase capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity) concerns rates across independent uses under a mean-energy constraint. Here a single use must store the whole register under a hard cutoff.
