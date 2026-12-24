@@ -610,4 +610,6 @@ The preceding [singular-phase construction](07-singular-phases.md) motivates enc
 
 The estimates here concern two independent uses with a growing number of levels per use. They leave the exact integer optimum for general finite $`N`$ open. The existence arguments select deterministic tables but give no efficient synthesis guarantee. The score formula evaluates the specified recovery without assuming its optimality for a fixed table.
 
+The [fixed-block theorem](09-fixed-blocks.md) explains the different scaling with three oscillators and quantifies the effect of an imperfect location record. The [common recovery argument](10-common-recovery.md) treats higher-rank intersections.
+
 [Scientific map](README.md) · [Singular phases](07-singular-phases.md) · [Checks](../verification/README.md)

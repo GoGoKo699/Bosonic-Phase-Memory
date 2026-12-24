@@ -12,6 +12,8 @@ The story begins with a resource question: whether the infinite number of levels
 | [6. Prior work](06-prior-work.md) | Attributes the code, statistical framework, and existing phase-tail formulas; compares the operational statement with nearby results. |
 | [7. Singular phases](07-singular-phases.md) | Separates arbitrary phase laws into two components and gives the dimension law under a hard cutoff. |
 | [8. Two independent oscillators](08-two-oscillators.md) | Gives the sharp dimension law, its arbitrary-code converse and balanced partitions for two unflagged uses. |
+| [9. Fixed blocks and records](09-fixed-blocks.md) | Classifies fixed fidelity targets, constructs syndrome codes and gives a finite three-oscillator example. |
+| [10. Common recovery](10-common-recovery.md) | Bounds the loss for any joint decoder, including one with noncommuting quantum flags. |
 
 ## Proof dependencies
 
@@ -22,6 +24,8 @@ Page 4 adds a mean-energy continuity bound to the page 2 response budget. With f
 Page 5 substitutes verified phase densities into the proved benchmark. The Gaussian weak-wrapping formula and limiting scalings are distinguished from exact wrapped probabilities. The comparison at equal Ramsey coherence keeps fixed dimension and fixed target error separate.
 
 Page 8 uses the separable overlap bound from page 2 on the doubly dephased branch. A common recovery couples the two single-error branches through rank-one intersections. The exact cyclic formula in [Bosonic Phase-Noise Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/70793515f76fb7083f12ca0579505409fa6d8415/science/02-phase-quantization.md) supplies the long-block comparison.
+
+Page 9 uses the Kraus rank of each dephasing branch and the pair bound on page 10. It also gives a direct counting argument for three unflagged uses. Page 10 extends the row and column method to higher-rank intersections. A flag discrimination estimate converts pairwise losses to a bound uniform in the record dimension.
 
 The [reproduction guide](../verification/README.md) identifies the finite identities and numerical comparisons that are checked computationally. Those checks support the derivations at their tested parameters; the written arguments establish the general claims.
 

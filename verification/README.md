@@ -62,3 +62,13 @@ OPENBLAS_NUM_THREADS=1 python3 check_table.py
 It also checks the inequalities for 120 normalized Kraus operators from 40 complex encoders, detects the failure of the unfiltered estimate and averages moments over small shift tables. The absolute tolerance is 1e-9. Run with Python assertions enabled.
 
 [The second check](two_uses/check_table.py) compares 24 real Gram square roots of order 576 with the character calculation for the [stored shift table](two_uses/shifts-288.txt). At 288 levels and logical dimension 24, both give 0.750010373955 within 1e-10. The [recorded results](two_uses/verification.txt) cover the first command. The asymptotic claims rely on the proofs.
+
+## Fixed blocks and records
+
+Run `python3 verification/check_fixed_blocks.py` from the repository root with Python 3.10 or later, NumPy and assertions enabled. The [script](check_fixed_blocks.py) checks the [fixed-block code](../science/09-fixed-blocks.md) and the [pair bound](../science/10-common-recovery.md#comparing-two-patterns) on finite instances.
+
+- Direct coset enumeration for 3, 6, 9, 12 and 24 levels reproduces the cyclic code counts and exact rational fidelities. At 24 levels the score is $`407/512`$ for dimension eight.
+- A separate three-oscillator check uses four levels and the 16 Walsh words whose three indices sum to zero under bitwise XOR. Correct the XOR syndrome on the first reported affected oscillator, defaulting to the first oscillator. A translation is corrected if all other components vanish. Direct number-projector Kraus traces give exactly $`25/64`$ without a record, $`77/128`$ with a perfect one and $`17/32`$ with a record erased one third of the time.
+- Two four-level oscillators encode four equal-index Walsh words. A joint recovery uses the syndrome to choose the flag measurement. For mixed flags with Bloch vectors of length 0.6 on the X and Y axes, the three nonzero syndromes use the normalized X minus Y direction, X and minus Y respectively. Each single-dephasing branch scores 0.753033008589. The spectral overlap is 0.7 and is unchanged by appending a maximally mixed register. For pure flags of absolute overlap $`c`$ the test uses the optimal binary measurement. Each branch loses $`3(1-\sqrt{1-c^2})/8`$ because only a nonzero translation needs correct location information. The floating-point checks use absolute tolerance $`2\times10^{-11}`$ including trace preservation.
+
+These cases check particular encoders and recoveries. The scaling and optimization over arbitrary channels follow from the proofs.

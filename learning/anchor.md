@@ -10,7 +10,7 @@ That test also works for two oscillators. Suppose each independently loses all c
 
 **Mark M. Wilde, [_Quantum Information Theory_](https://www.cambridge.org/core/books/quantum-information-theory/247A740E156416531AA8CB97DFDAE438), second edition, Cambridge University Press, 2017.** [DOI](https://doi.org/10.1017/9781316809976) · [Publisher’s contents](https://assets.cambridge.org/97811071/76164/frontmatter/9781107176164_frontmatter.pdf) · [Author’s reading draft](https://www.markwilde.com/qit-notes.pdf)
 
-Pages below indicate where the selected sections begin in the published edition. Use section numbers in the draft, which has different pagination. Start with **§9.5, Fidelity of a Quantum Channel** (p. 260) if the language of states, channels and purification is familiar. The overlap with an untouched reference is the common thread through the one- and two-oscillator proofs. Chapters 13 and 24 explain why a capacity calculation has a different operational meaning.
+Pages below indicate where the selected sections begin in the published edition. Use section numbers in the draft, which has different pagination. Start with **§9.5, Fidelity of a Quantum Channel** (p. 260) if the language of states, channels and purification is familiar. The overlap with an untouched reference is the common thread through the single-oscillator and fixed-block proofs. Chapters 13 and 24 explain why a capacity calculation has a different operational meaning.
 
 | Sections of Wilde | What to take from them | Next step here |
 |---|---|---|
@@ -44,7 +44,7 @@ F_e(\Lambda)
 
 Here $`K_s`$ are Kraus operators of the **entire** logical channel. The second line follows because $`\langle\Phi_d|(I\otimes K_s)|\Phi_d\rangle=\mathrm{Tr}(K_s)/d`$. This convention gives a probability. It makes the score linear in a mixture of channels with fixed encoding and recovery.
 
-The [model](../science/01-model-and-question.md#error-measures) also uses the minimum fidelity over reference-assisted inputs, $`F_{\mathrm{ref}}`$, and half the diamond distance from the identity, $`\varepsilon_\diamond`$. Testing this particular pair gives $`F_{\mathrm{ref}}\le F_e`$ and $`\varepsilon_\diamond\ge1-F_e`$. For the latter, a test for the original pair succeeds with probability one on an ideal memory and $`F_e`$ on the actual memory. The two-oscillator threshold uses $`F_e`$ alone.
+The [model](../science/01-model-and-question.md#error-measures) also uses the minimum fidelity over reference-assisted inputs, $`F_{\mathrm{ref}}`$, and half the diamond distance from the identity, $`\varepsilon_\diamond`$. Testing this particular pair gives $`F_{\mathrm{ref}}\le F_e`$ and $`\varepsilon_\diamond\ge1-F_e`$. For the latter, a test for the original pair succeeds with probability one on an ideal memory and $`F_e`$ on the actual memory. The fixed-block thresholds use $`F_e`$ alone.
 
 ### A qubit that passes every number test
 
@@ -141,6 +141,14 @@ The code clears the threshold by less than one thousandth. This certifies a feas
 A row and a column intersect at one cell. Pulling that intersection back through an encoder Kraus operator gives a matrix of rank at most one. Perfect recovery on both families would require these overlaps to be scalar multiples of the logical identity. The [converse](../science/08-two-oscillators.md#converse-for-arbitrary-joint-codes) quantifies the mismatch even for arbitrary mixed encoders. The [balanced construction](../science/08-two-oscillators.md#achievability-at-every-cutoff) controls how closely one recovery can align the two families.
 
 When $`d`$ is comparable to $`\sqrt N`$, the best joint codes lose about $`d/(2N)`$ in total on the two single-error branches. Balancing this against $`1/d`$ gives the leading scale. The proof controls the remainder and establishes $`d_N=\sqrt{2N}+O(1)`$ at fidelity $`3/4`$. At $`N=2t^2`$ the leading corrections cancel for $`d=2t`$. A [finer calculation](../science/08-two-oscillators.md#the-sign-of-the-correction) shows that grouping rows in triples allows a fixed code to clear the threshold for every sufficiently large integer $`t`$.
+
+## A missing location report
+
+Use the channel fidelity from Wilde §9.5 again. A location report names the oscillators that dephased. It says nothing about their number outcomes. For two oscillators, start with a perfect report and erase it independently with probability $`p`$. When exactly one oscillator dephased, the best guess is wrong half the time after an erasure. Hence $`e_1=p/2`$.
+
+At fidelity $`3/4`$, [the general threshold law](../science/09-fixed-blocks.md#reading-the-threshold) then gives dimension of order $`N/\sqrt{1+Np/2}`$. A fixed positive erasure probability still leaves square-root growth. Reducing it to $`1/N`$ restores linear growth. The comparison also works for a quantum record that a measurement cannot distinguish perfectly. The [joint recovery proof](../science/10-common-recovery.md) uses one isometry as in Wilde §5.2, now with the flag as an input. It has to preserve all the overlaps between possible input vectors, including nonorthogonal flags.
+
+With three oscillators the same fidelity target lies strictly between $`1/2`$ and $`7/8`$, the probabilities of at most one and at most two dephasings. No record is needed for linear growth. For example take nine levels and the three Fourier words with all indices equal to zero, three or six. Uniform number dephasing acts as a uniform shift of a Fourier index. Measure which translate of these three words contains the output, without reading which word. Undo a shift affecting the fewest coordinates. The [coset count](../science/09-fixed-blocks.md#an-explicit-three-oscillator-code) gives the pair-test score $`137/162`$. A wrong shift within the code cycles the three labels and has zero trace, so it contributes zero to Wilde’s formula.
 
 ## A dimension and a rate
 
