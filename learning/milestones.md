@@ -1,8 +1,8 @@
 # Thirty milestones for understanding Bosonic Phase Memory
 
-What can an oscillator remember if a phase rotation leaves the energy levels intact but changes the interference between them? Start with a single oscillator and end by asking why two independently disturbed oscillators can store a much larger register.
+What can an oscillator remember if a phase rotation leaves the energy levels intact but changes the interference between them? Start with a single oscillator and end by asking when a record of dephased locations changes the size of a protected register.
 
-The **12 background milestones** connect number states, noise, recovery and reference systems. By M12 the physical resources, error criterion and information available to the decoder are specified. The **18 narrative milestones** follow the argument from a single code’s response to a bound on every code. They compare that bound with explicit recoveries, track the photon cost, and explain what changes for singular noise and for two uses. M30 connects these results to the many-use communication problem.
+The **12 background milestones** connect number states, noise, recovery and reference systems. By M12 the physical resources, error criterion and information available to the decoder are specified. The **18 narrative milestones** follow the argument from a single code’s response to a bound on every code. They compare that bound with explicit recoveries, track the photon cost, and explain what changes for singular noise and for two uses. M30 connects fixed blocks and imperfect records to the many-use communication problem.
 
 The [source bridge](anchor.md) selects passages from **Mark M. Wilde, _Quantum Information Theory_, second edition, Cambridge University Press (2017)**. The [section numbers][Wilde] below refer to the published edition. The textbook supplies the quantum-information tools. The linked science pages give the oscillator arguments and their hypotheses, and [prior work](../science/06-prior-work.md) locates the borrowed constructions and research results.
 
@@ -172,7 +172,7 @@ The [source bridge](anchor.md) selects passages from **Mark M. Wilde, _Quantum I
 
 **Understanding target.** For the central-cell theorem, take a fixed $`d`$, fixed known even unimodal $`L^1`$ phase density, one oscillator with nondegenerate number spectrum, arbitrary deterministic endpoint channels, and no coherent bypass or preshared entanglement across the interval. Retained classical encoding records are allowed in an explicit extension. Additional information about the realized phase is a different resource. The theorem optimizes fidelity and diamond error without a photon budget.
 
-For the second task, each of two oscillators has $`N`$ levels. Independently on each, the channel either does nothing or removes all number coherences with equal probability. One joint encoder and one joint decoder must reach $`F_e\ge3/4`$ without knowing which dephasings occurred. The objective is the largest feasible $`d`$.
+For the second task, each of two oscillators has $`N`$ levels. Independently on each, the channel either does nothing or removes all number coherences with equal probability. One joint encoder and one joint decoder must reach $`F_e\ge3/4`$ without knowing which dephasings occurred. The objective is the largest feasible $`d`$. In the [fixed-block version](../science/09-fixed-blocks.md#model-and-theorem), vary the target fidelity and the fixed number of oscillators. A supplied flag can report imperfect information about the dephased subset to the decoder. Distinguish it from a measurement of the actual phase.
 
 **Dependencies and story role.** Integrates [M01–M11](#m01), particularly [M07](#m07), [M08](#m08), and [M11](#m11). It closes the background phase by identifying how the carrier, phase law, cutoff and success criterion enter each optimization.
 
@@ -424,14 +424,16 @@ For the second task, each of two oscillators has $`N`$ levels. Independently on 
 
 ### M30 — Which memory question does a dimension or a rate answer?
 
-**Central question.** How can one use store just a qubit at a given fidelity, two uses store a growing register, and long blocks support a different rate?
+**Central question.** Why does adding a third oscillator restore linear growth at fidelity $`3/4`$, and how does that compare with a rate over long blocks?
 
 **Understanding target.** Take the same half-identity, half-dephasing channel with $`N\ge2`$ levels per oscillator. At fidelity $`3/4`$ the one-use optimum dimension is two. For two independent uses the rate in logical qubits per use is $`\tfrac12\log_2 d_N`$. Compare it with the many-use, vanishing-error capacity $`Q_N=\frac{N+1}{2N}\log_2(N+1)-1`$. Their ratio tends to $`1/2`$. Identify where each calculation uses fixed error, a hard cutoff or a growing block length.
+
+At a fixed number of uses, compare the target with the probability of at most $`r`$ dephasings. Explain why an exact match at an interior threshold costs half a power of $`N`$ without location information. Trace how the common recovery bounds losses and how a syndrome code gains fidelity on the next layer. Use [a missing location report](anchor.md#a-missing-location-report) to explain the change when the best error in guessing a size-$`r`$ pattern from its flag falls to order $`1/N`$.
 
 **Dependencies and story role.** [M21](#m21), [M24](#m24), [M26–M29](#m26) connect the single-interval converse, matching codes, physical resources and two-use theorem. Explain why the central-cell formula needs a symmetric unimodal density, where singular mass enters, and when the finite loss guarantees apply.
 
 **Conceptual connection.** In one mode, uniform averaging bounds the overlap with the reference. In two uses, the common recovery also constrains how closely the two single-error branches can preserve that reference. The capacity comparison instead optimizes reliable transmission through long blocks. The resource and error conventions determine which of these statements applies.
 
-**Source pointers.** [Wilde §§13.5, 24.1 and 24.3–24.5 on coherent information and quantum capacity][Wilde] · [Single-mode theorem](../science/02-exact-benchmark.md#theorem) · [Finite resources](../science/04-finite-resources.md) · [One, two and many uses](../science/08-two-oscillators.md#one-use-two-uses-and-capacity) · [Prior work](../science/06-prior-work.md).
+**Source pointers.** [Wilde §§13.5, 24.1 and 24.3–24.5 on coherent information and quantum capacity][Wilde] · [Single-mode theorem](../science/02-exact-benchmark.md#theorem) · [Finite resources](../science/04-finite-resources.md) · [One, two and many uses](../science/08-two-oscillators.md#one-use-two-uses-and-capacity) · [Fixed blocks](../science/09-fixed-blocks.md) · [Quantum records](../science/10-common-recovery.md) · [Prior work](../science/06-prior-work.md).
 
 [Wilde]: https://assets.cambridge.org/97811071/76164/frontmatter/9781107176164_frontmatter.pdf

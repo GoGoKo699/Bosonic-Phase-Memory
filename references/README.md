@@ -12,6 +12,7 @@ The authoritative explanation of what each work establishes, what this project i
 | Singular laws and finite code dimension | [Separation and cutoff proof](../science/07-singular-phases.md) | `Klesse2007`, `HuangLamiWilde2024` |
 | Wrapped noise laws and storage-time consequences | [Noise laws and architecture](../science/05-noise-laws-and-architecture.md) | `NISTDLMFThetaProduct`, `LamiWilde2023` |
 | Two uses and phase coding | [Two oscillators](../science/08-two-oscillators.md) | `Zheng2024`, `Tomamichel2016` |
+| Fixed blocks and imperfect records | [Thresholds](../science/09-fixed-blocks.md) and [flag discrimination](../science/10-common-recovery.md) | `Tomamichel2016`, `TomamichelWildeWinter2017`, `ChengLiu2026` |
 | Earlier converses, capacity results, sensing, and code optimization | [Prior work](../science/06-prior-work.md) | The full bibliography, with the scope of each comparison stated in that chapter |
 
 The original bibliographic metadata were checked against primary publisher, author, or arXiv records on 23 October 2026. The bibliography records sources used by the project; it is not an exhaustive survey of bosonic quantum error correction.

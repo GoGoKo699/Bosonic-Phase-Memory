@@ -21,7 +21,7 @@ The converse applies to every allowed code. A finite-support number-phase constr
 
 For fixed $`d\ge2`$ and a fixed continuously differentiable, symmetric unimodal density with $`p'(\pi/d)\lt0`$, the best fidelity deficit below $`w_d(p)`$ and the best excess half-diamond error above $`1-w_d(p)`$ both scale as $`\Theta(E^{-2})`$. The photon budget $`E`$ caps the encoded mean for every logical input, averaging over the retained classical record. The converse covers arbitrary deterministic codes, including those with arbitrarily high photon-number tails. The cyclically twirled sine code achieves the same order. [Sharp mean-energy law](science/04-finite-resources.md#sharp-mean-energy-law)
 
-## What can a second oscillator store?
+## What changes with two or three oscillators?
 
 Each oscillator has $`N`$ levels. Independently, a fair coin leaves it alone or completely dephases its number basis. Nobody sees the coins. At entanglement fidelity $`3/4`$, one oscillator can hold a qubit for $`N\ge2`$. With two oscillators, the largest joint logical dimension satisfies
 
@@ -30,6 +30,18 @@ d_N=\sqrt{2N}+O(1).
 ```
 
 The [two-oscillator proof](science/08-two-oscillators.md) gives a balanced encoding and one recovery that works without knowing which oscillator dephased. It also bounds every deterministic joint code. For eight levels per oscillator, the four-label example reaches $`0.7508543591`$.
+
+**Three oscillators store a register of dimension proportional to $`N`$.** The [explicit cyclic code](science/09-fixed-blocks.md#an-explicit-three-oscillator-code) uses multiples of three as Fourier labels. With 24 levels per oscillator, it stores three logical qubits at fidelity $`407/512`$. For every $`N\ge3`$ the optimum at target $`3/4`$ lies between $`\lfloor N/3\rfloor`$ and $`(N+1)/(2-3/N+1/N^2)`$.
+
+Why do two oscillators behave differently? The target $`3/4`$ is exactly the probability of at most one failure in two uses. In three uses it falls between the probabilities of at most one and at most two failures. At an exact threshold, even the reliability of a record of the failed locations changes how much can be stored.
+
+For fixed $`m`$ oscillators let $`B_r`$ be the probability of at most $`r`$ failures. If the decoder receives a classical or quantum record prepared solely from the failed subset, let $`e_r`$ be the best guessing error from that record alone among the equally likely size-$`r`$ subsets. At $`1\le r\lt m`$, the [optimal dimension](science/09-fixed-blocks.md) obeys
+
+```math
+d_*(B_r)=\Theta_m\!\left(\frac{N^{m-r}}{\sqrt{1+Ne_r}}\right).
+```
+
+Without a record this costs half a power of $`N`$ compared with any fixed target strictly between $`B_{r-1}`$ and $`B_r`$. A binary syndrome code attains the scaling. The [converse](science/10-common-recovery.md) covers joint processing of the record and the oscillators.
 
 The sister project [Bosonic Phase-Noise Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity) evaluates the same channel over many independent uses. Its exact cyclic capacity formula lets us compare the total information stored in two uses at fixed fidelity with the rate per use at vanishing error.
 
@@ -77,7 +89,7 @@ The central proof has two parts. Uniform phase averaging completely dephases the
 
 The educational anchor is Mark M. Wilde, [*Quantum Information Theory*, second edition (2017)](https://doi.org/10.1017/9781316809976). The [source bridge](learning/anchor.md) connects channel dilations, fidelity and quantum coding to the oscillator models.
 
-The [30-milestone map](learning/milestones.md) has two connected phases: **12 background milestones** build the physical and operational model; **18 narrative milestones** develop the converse, matching construction, resource bounds, and the transition from one oscillator to two. The targets belong to the project and apply to any reader.
+The [30-milestone map](learning/milestones.md) has two connected phases. The **12 background milestones** build the physical and operational model. The **18 narrative milestones** develop the converse, matching construction, resource bounds, and the transition from one oscillator to a fixed block with imperfect records. The targets belong to the project and apply to any reader.
 
 Start at the [learning entrypoint](learning/README.md) for the guided route, or use the [scientific reading guide for LLMs](llms.txt) to locate authoritative statements and preserve the distinctions between the exact optimum, finite constructions, and physical implementation.
 
@@ -96,7 +108,7 @@ python3 verification/check_finite_resources.py
 python3 verification/check_singular_phases.py
 ```
 
-These two programs use the standard library. The [two-oscillator checks](verification/README.md#two-independent-oscillators) also use NumPy. The [verification guide](verification/README.md) explains the independent formulas compared, records the expected output, and gives the plotting command and pinned dependency. Finite numerical checks complement the written proofs.
+These two programs use the standard library. With NumPy, run `python3 verification/check_fixed_blocks.py` for [three-use codes and classical and quantum flags](verification/README.md#fixed-blocks-and-records). The [two-oscillator checks](verification/README.md#two-independent-oscillators) also use NumPy. The [verification guide](verification/README.md) explains the independent formulas compared, records the expected output, and gives the plotting command and pinned dependency. Finite numerical checks complement the written proofs.
 
 ## Scope
 

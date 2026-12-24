@@ -6,6 +6,8 @@
 
 The oscillator has an unbounded number of levels, but its number generator is nondegenerate. Uniform phase averaging therefore destroys all entanglement. This puts an integral budget on every code's fidelity response. For an even phase density that is nonincreasing away from zero, the optimal probability mass under that budget is the central interval of width 2*pi/d. A number-phase comb and modular-phase decoder approach this bound while retaining an unknown d-dimensional quantum state. With a mean photon budget E, every code has a finite transition across the cell boundary. For fixed d and a smooth density with nonzero slope at that boundary, this forces an excess error of order E^-2. A twirled sine-envelope code reaches that order.
 
+With independent fair dephasing, the unflagged dimensions at entanglement fidelity 3/4 are two, sqrt(2N)+O(1), and Theta(N) for one, two, and three uses. In general, at a binomial threshold B_r the best dimension for 1 <= r < m is Theta_m(N^(m-r)/sqrt(1+N e_r)). Here e_r is the optimum guessing error for a uniformly drawn r-subset given only the supplied flag. The real decoder may jointly process data and flag without learning the count.
+
 The authoritative account is organized by scientific topic. Read the assumptions and metric conventions before comparing a theorem or numerical value with another paper.
 
 ## Reader intentions and authoritative files
@@ -22,6 +24,8 @@ The authoritative account is organized by scientific topic. Read the assumptions
 - [References](references/README.md): bibliography map and distinction between research sources and the educational anchor.
 - [Bibliography](references/references.bib): verified machine-readable source records.
 - [Two unflagged oscillators](science/08-two-oscillators.md) proves d_N = sqrt(2N) + O(1) at entanglement fidelity 3/4 with independent fair dephasing. The result uses a hard cutoff on each mode. Compare [Bosonic Phase-Noise Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity) for the ordinary rate.
+- [Fixed blocks](science/09-fixed-blocks.md) gives the exact regimes, a Walsh syndrome construction, and finite bounds for three unflagged uses via cyclic Fourier labels.
+- [Common recovery](science/10-common-recovery.md) gives the rank-dependent pair loss inequality, its uniformity in quantum flag dimension and its relation to the Cheng–Liu discrimination bound.
 - [Verification](verification/README.md): commands, dependencies, expected outputs, figure provenance, and the limits of finite numerical checks.
 
 ## Learning route
@@ -35,7 +39,7 @@ Use Mark M. Wilde, Quantum Information Theory, second edition (2017), as the com
 ## Essential scientific distinctions
 
 - The central-cell formula concerns one oscillator and one unobserved phase-noise interval, with a known integrable even unimodal density. A known symmetry center can be rotated to zero.
-- The oscillator is the sole quantum memory through the interval. Retained classical encoding records and fresh recovery ancillas are allowed; coherent bypasses, preshared entanglement across the interval, external information about the realized phase, and intermediate correction change the task.
+- In the single-use problem, the oscillator is the sole quantum memory through the interval. Retained classical encoding records and fresh recovery ancillas are allowed; coherent bypasses, preshared entanglement across the interval, external information about the realized phase, and intermediate correction change the task.
 - Entanglement fidelity uses the normalized maximally entangled input and a squared overlap. Worst-case reference-assisted fidelity and half-diamond error are separate operational quantities; unentangled pure-input fidelity is not substituted for them.
 - The central probability gives an unrestricted-energy supremum and infimum, approached by finite-support codes. For continuous strictly decreasing densities and d greater than one, no normal code attains the limit.
 - Raw finite codes need not have half-diamond error equal to one minus entanglement fidelity. The optional retained classical cyclic twirl supplies that equality for the stated finite phase and joint-noise constructions.
@@ -47,6 +51,8 @@ Use Mark M. Wilde, Quantum Information Theory, second edition (2017), as the com
 - Number-phase coding, phase-bin recovery, sine phase states, and several statistical ingredients are established prior work. The precise comparison and limits of the literature screen are in science/06-prior-work.md.
 
 ## Reproduction route
+
+Run `python3 verification/check_fixed_blocks.py` with NumPy to compare cyclic coset counts, direct number projectors and joint quantum-flag recovery scores.
 
 Use verification/two_uses/verify.py with NumPy for the common recovery, moment checks and converse tests. The stored 288-level shifts have an independent full Gram check in verification/two_uses/check_table.py.
 
