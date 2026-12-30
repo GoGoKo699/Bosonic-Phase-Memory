@@ -437,3 +437,9 @@ At a fixed number of uses, compare the target with the probability of at most $`
 **Source pointers.** [Wilde §§13.5, 24.1 and 24.3–24.5 on coherent information and quantum capacity][Wilde] · [Single-mode theorem](../science/02-exact-benchmark.md#theorem) · [Finite resources](../science/04-finite-resources.md) · [One, two and many uses](../science/08-two-oscillators.md#one-use-two-uses-and-capacity) · [Fixed blocks](../science/09-fixed-blocks.md) · [Quantum records](../science/10-common-recovery.md) · [Prior work](../science/06-prior-work.md).
 
 [Wilde]: https://assets.cambridge.org/97811071/76164/frontmatter/9781107176164_frontmatter.pdf
+
+## Apply the final milestone
+
+Explain why vacuum requires negative window starts. Next count the real coordinates of a trace-one Hermitian effect plus one score and determine what would change if a second independent score had to survive the compression.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

@@ -21,6 +21,12 @@ The converse applies to every allowed code. A finite-support number-phase constr
 
 For fixed $`d\ge2`$ and a fixed continuously differentiable, symmetric unimodal density with $`p'(\pi/d)\lt0`$, the best fidelity deficit below $`w_d(p)`$ and the best excess half-diamond error above $`1-w_d(p)`$ both scale as $`\Theta(E^{-2})`$. The photon budget $`E`$ caps the encoded mean for every logical input, averaging over the retained classical record. The converse covers arbitrary deterministic codes, including those with arbitrarily high photon-number tails. The cyclically twirled sine code achieves the same order. [Sharp mean-energy law](science/04-finite-resources.md#sharp-mean-energy-law)
 
+## How many oscillator levels suffice for a multimodal density?
+
+When several phase peaks compete, there may be no preferred central interval to decode. A finite optimization still gives a certified approximation to the unrestricted entanglement fidelity. For a fixed register and a smooth density, the worst remaining gain from all higher levels is at most a constant divided by the square of the cutoff size.
+
+[Cutoff theorem and proof](science/extension.md) · [Window and compression checks](verification/check_extension.py)
+
 ## What changes with two or three oscillators?
 
 Each oscillator has $`N`$ levels. Independently, a fair coin leaves it alone or completely dephases its number basis. Nobody sees the coins. At entanglement fidelity $`3/4`$, one oscillator can hold a qubit for $`N\ge2`$. With two oscillators, the largest joint logical dimension satisfies
