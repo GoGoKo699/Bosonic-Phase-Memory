@@ -72,3 +72,7 @@ Run `python3 verification/check_fixed_blocks.py` from the repository root with P
 - Two four-level oscillators encode four equal-index Walsh words. A joint recovery uses the syndrome to choose the flag measurement. For mixed flags with Bloch vectors of length 0.6 on the X and Y axes, the three nonzero syndromes use the normalized X minus Y direction, X and minus Y respectively. Each single-dephasing branch scores 0.753033008589. The spectral overlap is 0.7 and is unchanged by appending a maximally mixed register. For pure flags of absolute overlap $`c`$ the test uses the optimal binary measurement. Each branch loses $`3(1-\sqrt{1-c^2})/8`$ because only a nonzero translation needs correct location information. The floating-point checks use absolute tolerance $`2\times10^{-11}`$ including trace preservation.
 
 These cases check particular encoders and recoveries. The scaling and optimization over arbitrary channels follow from the proofs.
+
+## [A finite approximation for arbitrary phase densities](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.

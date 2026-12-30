@@ -30,3 +30,7 @@ Page 9 uses the Kraus rank of each dephasing branch and the pair bound on page 1
 The [reproduction guide](../verification/README.md) identifies the finite identities and numerical comparisons that are checked computationally. Those checks support the derivations at their tested parameters; the written arguments establish the general claims.
 
 [Return to the repository](../README.md).
+
+## [A finite approximation for arbitrary phase densities](extension.md)
+
+A translated sine instrument and finite convex reduction bound the one-use entanglement-fidelity gain above N levels by order N⁻² for every fixed register and periodic phase density with integrable second derivative.

@@ -59,3 +59,8 @@ Use verification/two_uses/verify.py with NumPy for the common recovery, moment c
 Run `python3 verification/check_singular_phases.py` for the finite singular examples and `python3 verification/check_finite_resources.py` with Python 3.10 or later. It requires the standard library and reproduces the committed expected output. Rebuild the figure with the pinned plotting dependency and command in verification/README.md. The figure and CSV are analytic predictions, not device data.
 
 Numerical cases check finite formulas and indexing, including a qubit example of the mean-energy law. The general optimum, sharp scaling and loss bounds follow from the written proofs.
+
+## A finite approximation for arbitrary phase densities
+
+- [Model and proof](science/extension.md) — A translated sine instrument and finite convex reduction bound the one-use entanglement-fidelity gain above N levels by order N⁻² for every fixed register and periodic phase density with integrable second derivative.
+- [Finite check](verification/check_extension.py)
