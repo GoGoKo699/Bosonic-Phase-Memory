@@ -34,3 +34,7 @@ The [reproduction guide](../verification/README.md) identifies the finite identi
 ## [A finite approximation for arbitrary phase densities](extension.md)
 
 A translated sine instrument and finite convex reduction bound the one-use entanglement-fidelity gain above N levels by order N⁻² for every fixed register and periodic phase density with integrable second derivative.
+
+## [What if the Cantor digits are biased?](biased-cantor.md)
+
+For biased independent ternary digits, the one-use oscillator register has a Gaussian second-order cutoff law in log energy with an explicit error-dependent quantile.

@@ -76,3 +76,7 @@ These cases check particular encoders and recoveries. The scaling and optimizati
 ## [A finite approximation for arbitrary phase densities](../science/extension.md)
 
 Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
+
+## What if the Cantor digits are biased?
+
+From the project root run `python3 verification/check_biased_cantor.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/biased-cantor.md) explains the finite example and its limits.
