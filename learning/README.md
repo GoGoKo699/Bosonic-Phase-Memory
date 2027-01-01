@@ -24,3 +24,9 @@ The [milestone map](milestones.md) gives each question an understanding target, 
 - **Narrative and innovation, [M13–M30](milestones.md#m13).** The argument goes from a code’s response to the exact one-mode optimum, the photon cost and the limits of the physical interpretation. [M28–M30](milestones.md#m28) connect singular phases, the joint decoder, imperfect records and the comparison with long-block coding.
 
 [Science map](../science/README.md) · [Bibliography](../references/references.bib) · [Verification guide](../verification/README.md) · [Repository overview](../README.md) · [LLM reading guide](../llms.txt)
+
+## What if the Cantor digits are biased?
+
+Draw three generations of the Cantor tree with unequal branch weights. Cylinders of equal length carry different masses. Compare the number needed to retain most of the probability with the total number present.
+
+[Follow the argument](../science/biased-cantor.md) · [Check the example](../verification/check_biased_cantor.py)

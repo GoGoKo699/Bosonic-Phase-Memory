@@ -122,6 +122,12 @@ The central-cell theorem concerns one oscillator, one unobserved random phase in
 
 Two modes under the same collective phase have degenerate fixed-total-number subspaces and can evade the single-mode bound. External phase information and continuous correction change the problem. The separation theorem leaves the optimum for an arbitrary multimodal density open. The [model](science/01-model-and-question.md) and [physical interpretation](science/05-noise-laws-and-architecture.md) explain these boundaries.
 
+## What if the Cantor digits are biased?
+
+For biased independent ternary digits, the one-use oscillator register has a Gaussian second-order cutoff law in log energy with an explicit error-dependent quantile.
+
+[Derivation](science/biased-cantor.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_biased_cantor.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
